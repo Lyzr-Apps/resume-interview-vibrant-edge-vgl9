@@ -1,0 +1,14 @@
+{
+  "agents": {
+    "resume_improvement_agent": {
+      "agent_id": "6999dc93d3d55ea1a1fd6eef",
+      "name": "Resume Improvement Agent",
+      "type": "independent"
+    },
+    "interview_prep_agent": {
+      "agent_id": "6999dc93067ed23a02cf7e8d",
+      "name": "Interview Prep Agent",
+      "type": "independent"
+    }
+  }
+}

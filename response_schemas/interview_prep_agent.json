@@ -1,0 +1,62 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "InterviewPrepResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string"
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "number": {
+                "type": "number"
+              },
+              "question": {
+                "type": "string"
+              },
+              "difficulty": {
+                "type": "string"
+              },
+              "category": {
+                "type": "string"
+              },
+              "model_answer_framework": {
+                "type": "string"
+              },
+              "confidence_tip": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "number",
+              "question",
+              "difficulty",
+              "category",
+              "model_answer_framework",
+              "confidence_tip"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "general_tips": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "mode",
+        "questions",
+        "general_tips"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

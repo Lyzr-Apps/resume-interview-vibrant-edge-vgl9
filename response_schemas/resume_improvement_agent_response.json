@@ -1,0 +1,50 @@
+{
+  "agent_name": "Resume Improvement Agent",
+  "agent_id": "6999dc93d3d55ea1a1fd6eef",
+  "description": "Analyzes uploaded resume text for clarity, concision, structure, and role-specific tailoring. Returns prioritized, actionable improvement suggestions organized by section (summary, experience, skills, education, formatting).",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_score": "number",
+    "summary_assessment": "string",
+    "strengths": [
+      "string"
+    ],
+    "sections": [
+      {
+        "section_name": "string",
+        "suggestions": [
+          {
+            "priority": "string",
+            "issue": "string",
+            "suggestion": "string",
+            "before_text": "string",
+            "after_text": "string"
+          }
+        ]
+      }
+    ]
+  },
+  "example_response": {
+    "overall_score": 0,
+    "summary_assessment": "sample string",
+    "strengths": [
+      "sample string"
+    ],
+    "sections": [
+      {
+        "section_name": "sample string",
+        "suggestions": [
+          {
+            "priority": "sample string",
+            "issue": "sample string",
+            "suggestion": "sample string",
+            "before_text": "sample string",
+            "after_text": "sample string"
+          }
+        ]
+      }
+    ]
+  }
+}

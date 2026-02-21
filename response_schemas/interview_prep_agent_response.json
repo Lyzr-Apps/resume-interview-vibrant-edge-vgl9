@@ -1,0 +1,40 @@
+{
+  "agent_name": "Interview Prep Agent",
+  "agent_id": "6999dc93067ed23a02cf7e8d",
+  "description": "Generates personalized interview questions mixing resume-based and common behavioral/situational questions. Supports HR and Technical modes. Provides model answer frameworks and confidence tips. Conversational \u2014 user can ask follow-ups.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "mode": "string",
+    "questions": [
+      {
+        "number": "number",
+        "question": "string",
+        "difficulty": "string",
+        "category": "string",
+        "model_answer_framework": "string",
+        "confidence_tip": "string"
+      }
+    ],
+    "general_tips": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "mode": "sample string",
+    "questions": [
+      {
+        "number": 0,
+        "question": "sample string",
+        "difficulty": "sample string",
+        "category": "sample string",
+        "model_answer_framework": "sample string",
+        "confidence_tip": "sample string"
+      }
+    ],
+    "general_tips": [
+      "sample string"
+    ]
+  }
+}
